@@ -1,0 +1,10 @@
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\es_calcoloIMC\es_calcoloIMC\bin\Debug\es_calcoloIMC.exe.config
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\es_calcoloIMC\es_calcoloIMC\bin\Debug\es_calcoloIMC.exe
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\es_calcoloIMC\es_calcoloIMC\bin\Debug\es_calcoloIMC.pdb
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\es_calcoloIMC\es_calcoloIMC\obj\Debug\es_calcoloIMC.csproj.AssemblyReference.cache
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\es_calcoloIMC\es_calcoloIMC\obj\Debug\es_calcoloIMC.Form1.resources
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\es_calcoloIMC\es_calcoloIMC\obj\Debug\es_calcoloIMC.Properties.Resources.resources
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\es_calcoloIMC\es_calcoloIMC\obj\Debug\es_calcoloIMC.csproj.GenerateResource.cache
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\es_calcoloIMC\es_calcoloIMC\obj\Debug\es_calcoloIMC.csproj.CoreCompileInputs.cache
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\es_calcoloIMC\es_calcoloIMC\obj\Debug\es_calcoloIMC.exe
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\es_calcoloIMC\es_calcoloIMC\obj\Debug\es_calcoloIMC.pdb
