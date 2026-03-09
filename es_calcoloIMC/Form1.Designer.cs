@@ -43,12 +43,14 @@
             this.lst_persone = new System.Windows.Forms.ListBox();
             this.txt_nome = new System.Windows.Forms.TextBox();
             this.lbl_nome = new System.Windows.Forms.Label();
+            this.btn_salva = new System.Windows.Forms.Button();
             this.pnl_controllo.SuspendLayout();
             this.SuspendLayout();
             // 
             // pnl_controllo
             // 
             this.pnl_controllo.BackColor = System.Drawing.SystemColors.Info;
+            this.pnl_controllo.Controls.Add(this.btn_salva);
             this.pnl_controllo.Controls.Add(this.btn_avvia2);
             this.pnl_controllo.Controls.Add(this.btn_avvia);
             this.pnl_controllo.Controls.Add(this.rdb_varianza);
@@ -200,6 +202,16 @@
             this.lbl_nome.TabIndex = 0;
             this.lbl_nome.Text = "Nome Cognome";
             // 
+            // btn_salva
+            // 
+            this.btn_salva.Location = new System.Drawing.Point(340, 366);
+            this.btn_salva.Name = "btn_salva";
+            this.btn_salva.Size = new System.Drawing.Size(75, 38);
+            this.btn_salva.TabIndex = 14;
+            this.btn_salva.Text = "Salva\r\n\r\n";
+            this.btn_salva.UseVisualStyleBackColor = true;
+            this.btn_salva.Click += new System.EventHandler(this.btn_salva_Click);
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
@@ -232,6 +244,7 @@
         private System.Windows.Forms.RadioButton rdb_calcolo;
         private System.Windows.Forms.Button btn_avvia;
         private System.Windows.Forms.Button btn_avvia2;
+        private System.Windows.Forms.Button btn_salva;
     }
 }
 

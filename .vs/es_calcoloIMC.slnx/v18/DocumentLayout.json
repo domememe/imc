@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\graus\\Desktop\\Scuola\\Informatica\\Teoria\\C#\\es_calcoloIMC\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{817E9BCF-A70E-43AB-AB7D-984EBB5A0B3B}|es_calcoloIMC\\es_calcoloIMC.csproj|C:\\Users\\graus\\Desktop\\Scuola\\Informatica\\Teoria\\C#\\es_calcoloIMC\\es_calcoloimc\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{817E9BCF-A70E-43AB-AB7D-984EBB5A0B3B}|es_calcoloIMC\\es_calcoloIMC.csproj|c:\\users\\graus\\desktop\\scuola\\informatica\\teoria\\c#\\es_calcoloimc\\es_calcoloimc\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{817E9BCF-A70E-43AB-AB7D-984EBB5A0B3B}|es_calcoloIMC\\es_calcoloIMC.csproj|solutionrelative:es_calcoloimc\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{817E9BCF-A70E-43AB-AB7D-984EBB5A0B3B}|es_calcoloIMC\\es_calcoloIMC.csproj|c:\\users\\graus\\desktop\\scuola\\informatica\\teoria\\c#\\es_calcoloimc\\es_calcoloimc\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{817E9BCF-A70E-43AB-AB7D-984EBB5A0B3B}|es_calcoloIMC\\es_calcoloIMC.csproj|solutionrelative:es_calcoloimc\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{817E9BCF-A70E-43AB-AB7D-984EBB5A0B3B}|es_calcoloIMC\\es_calcoloIMC.csproj|C:\\Users\\graus\\Desktop\\Scuola\\Informatica\\Teoria\\C#\\es_calcoloIMC\\es_calcoloimc\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{817E9BCF-A70E-43AB-AB7D-984EBB5A0B3B}|es_calcoloIMC\\es_calcoloIMC.csproj|solutionrelative:es_calcoloimc\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{817E9BCF-A70E-43AB-AB7D-984EBB5A0B3B}|es_calcoloIMC\\es_calcoloIMC.csproj|c:\\users\\graus\\desktop\\scuola\\informatica\\teoria\\c#\\es_calcoloimc\\es_calcoloimc\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{817E9BCF-A70E-43AB-AB7D-984EBB5A0B3B}|es_calcoloIMC\\es_calcoloIMC.csproj|solutionrelative:es_calcoloimc\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{817E9BCF-A70E-43AB-AB7D-984EBB5A0B3B}|es_calcoloIMC\\es_calcoloIMC.csproj|C:\\Users\\graus\\Desktop\\Scuola\\Informatica\\Teoria\\C#\\es_calcoloIMC\\es_calcoloimc\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{817E9BCF-A70E-43AB-AB7D-984EBB5A0B3B}|es_calcoloIMC\\es_calcoloIMC.csproj|solutionrelative:es_calcoloimc\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -32,35 +32,33 @@
               "RelativeDocumentMoniker": "es_calcoloIMC\\Form1.cs",
               "ToolTip": "C:\\Users\\graus\\Desktop\\Scuola\\Informatica\\Teoria\\C#\\es_calcoloIMC\\es_calcoloIMC\\Form1.cs",
               "RelativeToolTip": "es_calcoloIMC\\Form1.cs",
-              "ViewState": "AgIAAE8AAAAAAAAAAADwv1IAAAAsAAAAAAAAAA==",
+              "ViewState": "AgIAAMoAAAAAAAAAAAAAANUAAABPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-04T12:02:21.09Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Form1.Designer.cs",
               "DocumentMoniker": "C:\\Users\\graus\\Desktop\\Scuola\\Informatica\\Teoria\\C#\\es_calcoloIMC\\es_calcoloIMC\\Form1.Designer.cs",
               "RelativeDocumentMoniker": "es_calcoloIMC\\Form1.Designer.cs",
               "ToolTip": "C:\\Users\\graus\\Desktop\\Scuola\\Informatica\\Teoria\\C#\\es_calcoloIMC\\es_calcoloIMC\\Form1.Designer.cs",
               "RelativeToolTip": "es_calcoloIMC\\Form1.Designer.cs",
-              "ViewState": "AgIAAJkAAAAAAAAAAAAAAL8AAAAnAAAAAAAAAA==",
+              "ViewState": "AgIAAJsAAAAAAAAAAAAAAMEAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-04T18:38:13.364Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-04T18:38:13.364Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "Form1.cs [Progettazione]",
               "DocumentMoniker": "C:\\Users\\graus\\Desktop\\Scuola\\Informatica\\Teoria\\C#\\es_calcoloIMC\\es_calcoloIMC\\Form1.cs",
               "RelativeDocumentMoniker": "es_calcoloIMC\\Form1.cs",
               "ToolTip": "C:\\Users\\graus\\Desktop\\Scuola\\Informatica\\Teoria\\C#\\es_calcoloIMC\\es_calcoloIMC\\Form1.cs [Progettazione]",
               "RelativeToolTip": "es_calcoloIMC\\Form1.cs [Progettazione]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-04T11:59:59.58Z",
-              "EditorCaption": " [Progettazione]"
+              "WhenOpened": "2026-03-04T11:59:59.58Z"
             }
           ]
         }
